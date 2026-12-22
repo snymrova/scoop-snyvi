@@ -1,11 +1,11 @@
 {
-    "version": "2.2.0",
+    "version": "2.4.0",
     "description": "All your passion projects, in one calm place",
     "homepage": "https://mrova.rocks/snyvi",
     "license": "MIT",
-    "url": "https://github.com/snymrova/snyvi/releases/download/v2.2.0/snyvi-2.2.0-x86_64-pc-windows-msvc.zip",
-    "hash": "c2e6824ad294436445ead024ce08bbf234ba93e64033164d47db1756641bead3",
-    "extract_dir": "snyvi-2.2.0-x86_64-pc-windows-msvc",
+    "url": "https://github.com/snymrova/snyvi/releases/download/v2.4.0/snyvi-2.4.0-x86_64-pc-windows-msvc.zip",
+    "hash": "3f233314b3ddd7553cfb9b22a0e5987a0792e5fdce726020aec28803ae416b6e",
+    "extract_dir": "snyvi-2.4.0-x86_64-pc-windows-msvc",
     "bin": "snyvi.exe",
     "pre_uninstall": [
         "if (Test-Path \"$dir\\snyvi.exe\") { & \"$dir\\snyvi.exe\" stop 2>$null }",
